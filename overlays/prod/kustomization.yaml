@@ -4,7 +4,7 @@ resources:
   - ../../base
 images:
   - name: agenda-app
-    newName: image-registry.openshift-image-registry.svc:5000/rafael/agenda
+    newName: image-registry.openshift-image-registry.svc:5000/rafael-dev/agenda
     newTag: v1
 replicas:
   - name: agenda-web
